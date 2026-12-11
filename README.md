@@ -197,5 +197,4 @@ PowerMod()   : Modular exponentiation
 conv<long>() : Convert ZZ to normal integer
 
 --------------------------------------------------
-End of Explanation
 --------------------------------------------------
